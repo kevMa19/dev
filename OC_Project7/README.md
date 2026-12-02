@@ -56,4 +56,4 @@ Feel free to explore and customize the application to your needs!
 
 ## Github repository
 
-[github repo] (https://github.com/Junyoung190198/OC_Project7.git)
+[My GitHub](https://github.com/kevMa19)
